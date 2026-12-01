@@ -1,0 +1,44 @@
+{
+  "chart": {
+    "result": [
+      {
+        "meta": {
+          "currency": "USD",
+          "symbol": "AAPL",
+          "fullExchangeName": "NasdaqGS",
+          "instrumentType": "EQUITY",
+          "shortName": "Apple Inc.",
+          "longName": "Apple Inc.",
+          "regularMarketPrice": 354.0,
+          "previousClose": 358.54,
+          "chartPreviousClose": 358.54,
+          "regularMarketDayHigh": 359.44,
+          "regularMarketDayLow": 352.13,
+          "regularMarketVolume": 61179184,
+          "fiftyTwoWeekHigh": 360.83,
+          "fiftyTwoWeekLow": 243.42,
+          "priceHint": 2,
+          "regularMarketTime": 1796072401,
+          "currentTradingPeriod": {
+            "pre": { "start": 1000, "end": 2000 },
+            "regular": { "start": 2000, "end": 3000 },
+            "post": { "start": 3000, "end": 4000 }
+          }
+        },
+        "timestamp": [2000, 2300, 2600, 2900],
+        "indicators": {
+          "quote": [
+            {
+              "close": [358.2, null, 355.1, 354.0],
+              "open": [359.05, 358.0, 356.0, 355.0],
+              "high": [359.44, 358.2, 356.5, 355.2],
+              "low": [357.5, 355.0, 354.8, 352.13],
+              "volume": [100, 50, 80, 90]
+            }
+          ]
+        }
+      }
+    ],
+    "error": null
+  }
+}

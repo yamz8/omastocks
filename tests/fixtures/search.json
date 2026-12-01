@@ -1,0 +1,22 @@
+{
+  "quotes": [
+    {
+      "symbol": "AAPL",
+      "shortname": "Apple Inc.",
+      "quoteType": "EQUITY",
+      "exchDisp": "NASDAQ"
+    },
+    {
+      "symbol": "AAPL=F",
+      "shortname": "Apple Futures",
+      "quoteType": "FUTURE",
+      "exchDisp": "CME"
+    },
+    {
+      "symbol": "^GSPC",
+      "shortname": "S&P 500",
+      "quoteType": "INDEX",
+      "exchDisp": "SNP"
+    }
+  ]
+}

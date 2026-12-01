@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Stocks
+Name[da]=Aktier
+Comment=Watch stock prices
+Comment[da]=Følg aktiekurser
+Exec=omastocks
+Icon=omastocks
+Terminal=false
+Categories=Office;Finance;
+StartupWMClass=omastocks
